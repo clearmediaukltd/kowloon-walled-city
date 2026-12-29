@@ -19,6 +19,6 @@ The code and 3D models are not open source: all rights reserved, except for the 
 - **Street plan:** traced, straightened and annotated from [a photograph of the street plan panel](https://commons.wikimedia.org/wiki/File:Streets_in_Kowloon_Walled_City.jpg) by Lord Jaraxxus, Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The traced plan is shared under the same licence. The panel's original surveyors are not named on the parts we can read. If it is your work, please get in touch by opening an issue.
 - **Scale and north:** © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 - **Surface textures and sky:** [Poly Haven](https://polyhaven.com/), CC0.
-- **three.js:** MIT licence, © three.js authors.
+- **three.js:** MIT licence, © three.js authors. **Noto Sans and Noto Sans HK:** SIL Open Font License 1.1. Full texts in [licences.txt](licences.txt).
 
 No photographs or drawings of the City are included.

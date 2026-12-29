@@ -1,0 +1,7 @@
+/* Noto Sans and Noto Sans HK, only the characters these pages use. SIL Open Font License 1.1: see ../licences.txt */
+@font-face{font-family:'Noto Sans';font-weight:400;font-display:swap;src:url(latin-400.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans';font-weight:600;font-display:swap;src:url(latin-600.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans';font-weight:900;font-display:swap;src:url(latin-900.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans HK';font-weight:400;font-display:swap;src:url(hk-400.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans HK';font-weight:600;font-display:swap;src:url(hk-600.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans HK';font-weight:900;font-display:swap;src:url(hk-900.woff2) format('woff2')}
